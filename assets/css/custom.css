@@ -1,0 +1,114 @@
+@font-face {
+    font-family: 'Fahkwang-Bold';
+    src: url('/assets/fonts/Fahkwang-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Fahkwang-SemiBold';
+    src: url('/assets/fonts/Fahkwang-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SVN-Bali Script';
+    src: url('/assets/fonts/SVN-Bali Script.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'UTM Avo';
+    src: url('/assets/fonts/UTM Avo.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'UTM HelveBold';
+    src: url('/assets/fonts/UTM HelveBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'UTM HelveBold_Italic';
+    src: url('/assets/fonts/UTM HelveBold_Italic.ttf') format('truetype');
+}
+
+:root {
+    --primary-color: #0198b0;
+}
+
+body {
+    font-family: 'Fahkwang-Bold', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.fw-fw-bold {
+    font-family: 'Fahkwang-Bold', sans-serif; /* Thay đổi tên font theo ý muốn */
+    
+}
+
+.fw-fw-semibold {
+    font-family: 'Fahkwang-SemiBold', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.fw-utm-a {
+    font-family: 'UTM Avo', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.fw-utm-h {
+    font-family: 'UTM HelveBold', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.fw-utm-italic {
+    font-family: 'UTM HelveBold_Italic', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.fw-svn {
+    font-family: 'SVN-Bali Script', sans-serif; /* Thay đổi tên font theo ý muốn */
+}
+
+.border-primary {
+    border-color: var(--primary-color) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.section-home {
+    background-image: url('/assets/file/system/bg_section.png');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    height: 100vh !important;
+    display: flex;
+}
+
+.section-detail {
+    background-image: url('/assets/file/system/bg_section_2.png');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.section-sm {
+    background-image: url('/assets/file/system/bg_section_sm.png');
+    background-size: contain;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.label-form {
+    top: -20px !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color) !important;
+    color: white !important;
+}
+
+.section-timeline {
+    background-image: url('/assets/file/system/bg_section.png');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    height: 100vh !important;
+}
